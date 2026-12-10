@@ -213,10 +213,7 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 - Complete documentation
 
 ### Screenshots
-[add screenshots here]
-
-### Demo Video
-[add link if applicable]
+<img width="1280" height="686" alt="image" src="https://github.com/user-attachments/assets/d128f1bb-8813-4aac-ae0e-63fb82100b87" />
 
 ---
 
