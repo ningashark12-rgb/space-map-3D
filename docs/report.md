@@ -188,7 +188,7 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 - Implemented `CelestialObject`, `Star`, `StarMap`
 - Implemented data loading from CSV
 - Wrote unit tests for core module
-- [add specific commits/PRs]
+- Pushed the complete Core module as a single feature branch, which was merged into main via a Pull Request.
 
 ### Member B — AI & Pathfinding
 - Implemented `Pathfinder` base class
