@@ -199,7 +199,8 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 - Implemented `Camera`, `StarRenderer`
 - Implemented `UI`, `Selection`
 - Wrote unit tests for render/ui modules
-- [add specific commits/PRs]
+- Implemented the full OpenGL rendering engine, textured planets, and screen-space selection algorithm.
+- Integrated the real Core module into the main branch.
 
 ---
 
@@ -224,7 +225,7 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 - **STL usage** — containers and algorithms simplify complex logic
 - **Templates** — generic graph and PathFinder allow reuse
 - **Teamwork** — GitHub branches and PRs enable parallel work
-- **Challenges** — [add what was hard]
+- **Challenges** — Dealing with team restructuring, overcoming complex 3D-to-2D projection math, and fixing OpenGL window resizing issues.
 
 ---
 
