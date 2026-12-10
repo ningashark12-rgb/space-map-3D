@@ -156,7 +156,7 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 ## 7. Development Process
 
 ### GitHub Workflow
-- **Branches:** one per feature (`feature/astar`, `feature/camera`, etc.)
+- **Branches:** one main branch and Member A pushed he's work into a specific branch before Member A approving it and merging it into main
 - **Pull Requests:** each feature merged via PR with review
 - **Task Board:** GitHub Projects with To Do / In Progress / Done columns
 - **Commits:** small, descriptive, ~50+ commits total
@@ -243,6 +243,10 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 This appendix documents the actual development timeline and individual contributions.
 
 ### Member A — Core & Graph
+- Implemented the real CelestialObject, Star, StarMap, StarData, and Graph<T> classes.
+- Implemented data loading from CSV.
+- Wrote unit tests for the Core module.
+- Pushed the complete Core module as a single feature branch, which was merged into main via a Pull Request.
 
 ### Member B — Search algorithms & Pathfinding & Rendering
 - Oct 8: Created GitHub repository with README, LICENSE, .gitignore
@@ -278,3 +282,6 @@ This appendix documents the actual development timeline and individual contribut
 - Nov 8: Implemented a dynamic UI panel using SFML Text, displaying the calculated path distance in real-time when a star is clicked.
 - Nov 8: Added 3D Star Labels by projecting 3D coordinates to 2D screen space.
 - Nov 8: Successfully compiled and ran a fully interactive 3D application: User can fly with WASD, click any star, and watch the A* algorithm draw the shortest path and calculate the distance.
+
+Final Steps : 
+September 25: Member A completed the real Core module and pushed it to the feature/real-core-module branch. After reviewing the Pull Request, Member B successfully merged the Core module into main, updating main.cpp to use std::unique_ptr for memory management. The mock Core module was removed, and the full application was integrated with the real graph structure. All unit tests passed successfully after integration.
