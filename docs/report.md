@@ -5,7 +5,7 @@
 - Member A — Core & Graph
 - Member B — Search algorithms & 3D Rendering
 
-**Date:** [fill in when submitting]  
+**Date:** [21/12/2026]  
 **Repository:** https://github.com/ningashark12-rgb/space-map-3D
 
 ---
