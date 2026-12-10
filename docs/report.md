@@ -214,6 +214,7 @@ TEST(HeuristicTest, EuclideanIsAdmissible) { ... }
 
 ### Screenshots
 <img width="1280" height="686" alt="image" src="https://github.com/user-attachments/assets/d128f1bb-8813-4aac-ae0e-63fb82100b87" />
+<img width="1280" height="684" alt="image" src="https://github.com/user-attachments/assets/35ad9ea9-5ebb-44dc-aff8-18228b080120" />
 
 ---
 
